@@ -1,1 +1,1 @@
-# Pagina inicial del proyecto integrador de Digital House 2019: E-Commerce
+# Grupo 6 - E-Commerce
