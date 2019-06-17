@@ -16,6 +16,9 @@ Nuestra plataforma sera _el punto de conexion entre los clientes para sus negoci
 ## Funcionalidades
 
 ## Desarrollo
+Empleando la metodología Scrum, se ejecutaran avances progresivos e incrementales mediante iteraciones, con el objetivo de obtener entregas parciales del producto final.
+
+Podes seguir nuestro progreso desde [acá](https://github.com/LeoStrupeni/DH_ProyectoIntegrador/wiki/Progreso-del-Desarrollo).
 
 ### Finalizado
 
