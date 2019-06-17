@@ -9,6 +9,7 @@
 * Validaciones - Formularios
 
 **En Progreso**:
+* Funcionalidad - Crear archivo de funciones
 
 **Completo**:
 * Vista - Formulario de Contacto
