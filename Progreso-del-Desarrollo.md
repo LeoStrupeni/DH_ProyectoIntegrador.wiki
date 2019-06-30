@@ -27,5 +27,17 @@
 * Vista - Carrito de Compra
 * Validaciones - Formularios
 
+## Minuta de la reunión 29/06
+* Dos NAV en lugar de una sola
+* Modificar el login dentro del modal
+* Modificar footer para utilizar dos filas
+* Utilizar un modal para newsletter (ejemplo https://asorum.com.ar/)
+* Nav fija con carrito para pantalla de compras
+* Probar gama de negros y marrones (psicologia de colores)
+* Fomulario de contacto como Modal
+* Container principal ocupe todo el ancho
+* Agregar listado de productos al index y mergear a master
+* Web responsive para catálogo de productos (obligatorios), vista de listado de productos, vista del detalle de un producto, vista del carrito de compra\
+* Actualizar modals
 
 
