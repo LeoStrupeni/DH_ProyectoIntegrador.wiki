@@ -41,6 +41,7 @@
 * Vista del carrito de compra
 
 **En Progreso**:
+* Hoja de búsqueda de Productos Funcional
 * Perfil de Usuario
 * Vista panel de administrador de productos - A/B/M.
 * Teniendo nuestros dos formularios (registración y login), y consiguiendo que ambos permitan registrarse a nuestra plataforma y loguearse respectivamente, vamos a tener que asegurarnos de que los datos cargados corresponden a los datos que necesitamos.
