@@ -59,7 +59,7 @@
 
 ***
 
-## LARAVEL - 4 - Comienzo 06/08 
+## LARAVEL - Comienzo 06/08 
 
 **Migración proyecto al framework Laravel**
 * Configuración de archivo _.env_ con las lineas de opciones que se deben de configurar.
@@ -74,7 +74,7 @@
 * Generación de una Api (Products, Brands y Categories) para el formulario de búsqueda de productos.
 * Creación de Middleware para agregar seguridad de ingreso a distintos sitios de la web
 
-## JavaScript - 5 - Comienzo 29/08 
+## JavaScript - Comienzo 29/08 
 
 **Generacion de funcionalidades al Proyecto**
 * Validación en Formularios (Contacto, Registro, Login y Suscripción)
@@ -82,4 +82,5 @@
 * Uso de la Api generada, para mostrar lista de productos similares a los caracteres ingresados
 
 ## Revision presentacion - 7 - 10/09
+
 **Revision General del funcionamiento de la web**
