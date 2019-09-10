@@ -12,7 +12,7 @@
 
     * [LARAVEL - Comienzo 06/08](https://github.com/LeoStrupeni/DH_ProyectoIntegrador/wiki/Progreso-del-Desarrollo#laravel---comienzo-0608)
 
-    * [JavaScript - Comienzo 29/08](https://github.com/LeoStrupeni/DH_ProyectoIntegrador/wiki/Progreso-del-Desarrollo#JavaScript----comienzo-2908 )
+    * [JavaScript - Comienzo 29/08](https://github.com/LeoStrupeni/DH_ProyectoIntegrador/wiki/Progreso-del-Desarrollo#JavaScript---comienzo-2908)
 
 
 * [Por definir](https://github.com/LeoStrupeni/DH_ProyectoIntegrador/wiki/Conceptos-Generales#por-definir)
