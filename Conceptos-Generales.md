@@ -1,4 +1,4 @@
-# Grupo 6 - E-Commerce
+# CAPONE - Grupo 6 - E-Commerce
 Documentación sobre el proyecto integrador del curso Programador Web Full Stack llevado a cabo en [Digital House](https://www.digitalhouse.com/) - sede Rosario.
 
 ## Concepto
@@ -7,16 +7,24 @@ Desarrollamos un sitio web de comercio electrónico (también conocido como _e-c
 Los clientes podrán comerciar entre si todo tipo de bebidas alcohólicas:
 
 * Cervezas (locales e internacionales)
-* Vinos
+* Vinos (Blanco, Tinto, Rosado, Espumante, Etc.)
 * Whisky
 * Ron
+* Brandy
+* Champagne
+* Cognac
+* Fernet
+* Gin
+* Tequila
+* Vodka
+* Aperitivos entre otros
 
 Nuestra plataforma será el punto de conexión entre los clientes para sus negociaciones: vendedores particulares podrán comunicarse y establecer negocio con mayoristas, generando una oportunidad de ganancia para ambos sectores, así como también mayoristas podrán ofrecer sus productos a todo tipo de consumidores.
 
 ## Funcionalidades
 Utilizando las ultimas tecnologías web, sumado a una interfaz amigable e interactiva para todo tipo de usuario, crearemos un nuevo canal de venta y compra donde cada persona podrá encontrar el tipo de bebida que anda buscando.
 
-Estas serán las principales características que compondrán la plataforma:
+Las principales características que compondrán la plataforma:
 * Se creara un **usuario por cada persona** que desee formar parte del sistema
     * El mismo podrá registrarse como **Mayorista, Minorista o Usuario Particular**, dependiendo del tipo de negocio que busca generar
     * Cada uno de ellos tendrá un **registro de las actividades** dentro de la plataforma (compra, venta, interacciones con otros usuarios)
@@ -24,7 +32,7 @@ Estas serán las principales características que compondrán la plataforma:
 * El catalogo de productos será mostrado en _hermosas vistas atractivas y fáciles de interactuar_
     * En caso de que se le quiera otorgar mayor importancia a cierta publicación, los usuarios _tendrán la alternativa de, mediante pagos especiales_, poder mostrar sus productos por encima del resto de las publicaciones.
     * Utilizando diferentes tipos de filtros, los consumidores tendran multitud de herramientas para encontrar lo que buscan: **graduación alcohólica, tipo de bebida, tipo de ocasión para consumir, local o internacional, entre otras.**
-* El carro de compras permitirá poder adquirir **una cantidad ilimitada de productos al mismo tiempo**: la única limitación será la ambición del cliente.
+* El carro de compras permitirá poder adquirir **una cantidad ilimitada de productos al mismo tiempo**: la única limitación será la ambición del cliente y la disponibilidad del producto
 * Las formas de pago incluirán:
     * Tarjetas de Crédito
     * Tarjetas de Débito
