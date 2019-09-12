@@ -29,15 +29,10 @@ Las principales características que compondrán la plataforma:
     * El mismo podrá registrarse como **Mayorista, Minorista o Usuario Particular**, dependiendo del tipo de negocio que busca generar
     * Cada uno de ellos tendrá un **registro de las actividades** dentro de la plataforma (compra, venta, interacciones con otros usuarios)
     * La información personal y comercial a compartir **será definida en su totalidad por cada persona**
-* El catalogo de productos será mostrado en _hermosas vistas atractivas y fáciles de interactuar_
-    * En caso de que se le quiera otorgar mayor importancia a cierta publicación, los usuarios _tendrán la alternativa de, mediante pagos especiales_, poder mostrar sus productos por encima del resto de las publicaciones.
-    * Utilizando diferentes tipos de filtros, los consumidores tendran multitud de herramientas para encontrar lo que buscan: **graduación alcohólica, tipo de bebida, tipo de ocasión para consumir, local o internacional, entre otras.**
+* El catalogo de productos será mostrado en _vistas atractivas y fáciles de interactuar_
+    * En caso de querer otorgar mayor importancia a cierta publicación, los usuarios _tendrán la alternativa de, mediante pagos especiales_, poder mostrar sus productos por encima del resto de las publicaciones.
+    * Utilizando diferentes tipos de filtros, los consumidores tendrán multitud de herramientas para encontrar lo que buscan: **graduación alcohólica, tipo de bebida, tipo de ocasión para consumir, local o internacional, entre otras.**
 * El carro de compras permitirá poder adquirir **una cantidad ilimitada de productos al mismo tiempo**: la única limitación será la ambición del cliente y la disponibilidad del producto
-* Las formas de pago incluirán:
-    * Tarjetas de Crédito
-    * Tarjetas de Débito
-    * MercadoPago
-    * Deposito
     * Se implementaran las medidas de seguridad pertinentes para asegurar que **las transacciones sean completamente anónimas en la red y seguras para los clientes**
 * Las devoluciones serán sin costos en el tramo de los 10 días luego de realizar la compra.
 
@@ -58,3 +53,9 @@ Podes seguir nuestro progreso desde [acá](https://github.com/LeoStrupeni/DH_Pro
     * Venta de packs
 * Metodología de las promociones
     * Cupones de descuento
+* Implementacion de métodos de pagos
+    * Tarjetas de Crédito
+    * Tarjetas de Débito
+    * MercadoPago
+    * Deposito
+
