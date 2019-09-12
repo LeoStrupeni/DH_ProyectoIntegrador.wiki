@@ -48,7 +48,7 @@ Empleando la metodología Scrum, se ejecutaran avances progresivos e incremental
 
 Podes seguir nuestro progreso desde [acá](https://github.com/LeoStrupeni/DH_ProyectoIntegrador/wiki/Progreso-del-Desarrollo).
 
-## Por definir
+## Por implementar
 * Envío de productos
 * Expansión de catálogos
     * Accesorios para las bebidas
