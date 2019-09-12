@@ -29,12 +29,14 @@ Las principales características que compondrán la plataforma:
     * El mismo podrá registrarse como **Mayorista, Minorista o Usuario Particular**, dependiendo del tipo de negocio que busca generar
     * Cada uno de ellos tendrá un **registro de las actividades** dentro de la plataforma (compra, venta, interacciones con otros usuarios)
     * La información personal y comercial a compartir **será definida en su totalidad por cada persona**
+    * Cada usuario podrá subir una ilimitada cantidad de productos para comerciar, así como también *aplicar las modificaciones necesarias de manera directa y sencilla*
 * El catalogo de productos será mostrado en _vistas atractivas y fáciles de interactuar_
     * En caso de querer otorgar mayor importancia a cierta publicación, los usuarios _tendrán la alternativa de, mediante pagos especiales_, poder mostrar sus productos por encima del resto de las publicaciones.
     * Utilizando diferentes tipos de filtros, los consumidores tendrán multitud de herramientas para encontrar lo que buscan: **graduación alcohólica, tipo de bebida, tipo de ocasión para consumir, local o internacional, entre otras.**
 * El carro de compras permitirá poder adquirir **una cantidad ilimitada de productos al mismo tiempo**: la única limitación será la ambición del cliente y la disponibilidad del producto
     * Se implementaran las medidas de seguridad pertinentes para asegurar que **las transacciones sean completamente anónimas en la red y seguras para los clientes**
 * Las devoluciones serán sin costos en el tramo de los 10 días luego de realizar la compra.
+* Otorgaremos vías de comunicación directas para los usuarios para consultas relacionadas al uso de la plataforma
 
 ***
 
