@@ -36,7 +36,7 @@
 
 ## Sprint 4 - 06/08 a 12/09
 
-**Migración proyecto al framework Laravel**
+**Migración vanilla PHP a framework Laravel**
 * Configuración de archivo _.env_ con las lineas de opciones que se deben de configurar.
 * Creación de Modelos
 * Creación de Controladores
