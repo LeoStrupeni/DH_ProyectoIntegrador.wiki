@@ -1,1 +1,1 @@
-_Creado por: Leonardo Strupeni - Pablo Fuentes Keilty - Santiago Cortez | 2019 | Digital House - Rosario_
+_Creado por: Leonardo Strupeni - Santiago Cortez | 2019 | Digital House - Rosario_
